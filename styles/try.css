@@ -1,0 +1,414 @@
+p {
+    font-family: Roboto;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+
+  .apply-button {
+    background-color: rgb(29, 111, 182);
+    color: white;
+    border: none;
+    border-radius: 18px;
+    width: 200px;
+    height: 36px;
+    margin-right: 8px;
+    cursor: pointer;
+    font-weight: bolder;
+  }
+
+  .apply-button:hover {
+    background-color: rgb(29, 111, 182);
+    color: white;
+    border: none;
+    border-radius: 18px;
+    width: 200px;
+    height: 36px;
+    margin-right: 8px;
+    cursor: pointer;
+    font-weight: bolder;
+    opacity: 0.7;
+  }
+
+  .save-button {
+    background-color: white;
+    color: rgb(29, 111, 182);
+    border: rgb(29, 111, 182);
+    border-color: rgb(29, 111, 182);
+    border-style: solid;
+    border-width: 1.5px;
+    border-radius: 18px;
+    width: 80px;
+    height: 36px;
+    margin-right: 8px;
+    cursor: pointer;
+  }
+
+  .save-button:hover {
+    background-color: rgb(29, 111, 182);
+    color: white;
+    border-color: rgb(29, 111, 182);
+    border-style: solid;
+    border-width: 1.5px;
+    border-radius: 18px;
+    width: 80px;
+    height: 36px;
+    margin-right: 8px;
+    cursor: pointer;
+    opacity: 0.7;
+  }
+
+  .save-button:active {
+    background-color: white;
+    color: rgb(29, 111, 182);
+  }
+
+  .shop {
+    font-family: aerial;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+
+  .shop-description {
+    font-size: 16px;
+    font-style: aerial;
+    font-weight: normal;
+    color: dark-gray;
+    margin-top: 8px;
+    margin-left: 60px;
+  }
+
+  .shop-link {
+    cursor: pointer;
+    margin-left: 130px;
+    color: rgb(29, 111, 182);
+  }
+
+  .shop-link:hover {
+    text-decoration: underline;
+  }
+
+  .join-button {
+    background-color: white;
+    border-color: rgb(41, 118, 211);
+  }
+
+  .try {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+
+  .try-span {
+    color: gray;
+    font-size: 12px;
+    font-weight: normal;
+  }
+
+  .try2 {
+    color: green;
+    font-size: 12px;
+    margin-top: 4px;
+  }
+
+  .try3 {
+    color: gray;
+    font-size: 12px;
+    margin-top: 4px;
+  }
+
+  .try3-span {
+    color: red;
+  }
+
+  .name-input {
+    display: block;
+    width: 300px;
+    height: 36px;
+    border-radius: 18px;
+    border-color: rgb(29, 111, 182);
+    border-style: solid;
+    border-width: 1.5px;
+    padding-left: 12px;
+    margin-top: 20px;
+    margin-right: 8px;
+  }
+
+  .email-input {
+    display: block;
+    width: 300px;
+    height: 36px;
+    border-radius: 18px;
+    border-color: rgb(29, 111, 182);
+    border-style: solid;
+    border-width: 1.5px;
+    padding-left: 12px;
+    margin-top: 20px;
+    margin-right: 8px;
+  }
+
+  .appreciate {
+    display: inline-block;
+    width: 300px;
+    font-size: 16px;
+    font-weight: normal;
+    color: gray;
+    margin-top: 20px;
+  }
+
+  .Google-logo {
+    width: 20px;
+    vertical-align: middle;
+    margin-right: 8px;
+  }
+
+  .yes-button {
+    display: inline-block;
+    background-color: rgb(29, 111, 182);
+    color: white;
+    border: none;
+    border-radius: 18px;
+    width: 80px;
+    height: 36px;
+    margin-right: 8px;
+    cursor: pointer;
+  }
+
+  .no-button {
+    display: inline-block;
+    background-color: white;
+    color: rgb(29, 111, 182);
+    border: rgb(29, 111, 182);
+    border-color: rgb(29, 111, 182);
+    border-style: solid;
+    border-width: 1.5px;
+    border-radius: 18px;
+    width: 80px;
+    height: 36px;
+    margin-right: 8px;
+    cursor: pointer;
+  }
+
+  .G {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(66, 133, 244);
+    margin-top: 20px;
+  }
+
+  .o {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(234, 67, 53);
+    margin-top: 20px;
+  }
+
+  .o1 {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(251, 188, 5);
+    margin-top: 20px;
+  }
+
+  .g {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(66, 133, 244);
+    margin-top: 20px;
+  }
+
+  .l {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(52, 168, 83);
+    margin-top: 20px;
+  }
+
+  .e {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(234, 67, 53);
+    margin-top: 20px;
+  }
+
+  .search-input {
+    display: block;
+    width: 300px;
+    height: 36px;
+    border-radius: 18px;
+    border-color: rgb(29, 111, 182);
+    border-style: solid;
+    border-width: 1.5px;
+    padding-left: 12px;
+    margin-top: 20px;
+    margin-right: 8px;
+  }
+
+  .try-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 10px;
+    margin-top: 20px;
+  }
+
+  .Name1 {
+    font-family: aerial;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top:1px;
+  }
+
+  .Name2 {
+    font-family: aerial;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 1px;
+  }
+
+  .Name3 {
+    font-family: aerial;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 1px;
+  }
+
+  .button1 {
+    background-color: rgb(46, 87, 156);
+    color: white;
+    border: none;
+    width: 100px;
+    height: 30px;
+    margin-right: 8px;
+    cursor: pointer;
+  }
+
+  .button2 {
+    background-color: rgb(46, 87, 156);
+    color: white;
+    border: none;
+    width: 100px;
+    height: 30px;
+    margin-right: 8px;
+    cursor: pointer;
+  }
+
+  .button3 {
+    background-color: rgb(46, 87, 156);
+    color: white;
+    border: none;
+    width: 100px;
+    height: 30px;
+    margin-right: 8px;
+    cursor: pointer;
+  }
+
+  .Mutalfriends1{
+    font-size: 16px;
+    font-weight: normal;
+    color: gray;
+  }
+
+  .Mutalfriends2{
+    font-size: 16px;
+    font-weight: normal;
+    color: gray;
+  }
+
+  .Mutalfriends3{
+    font-size: 16px;
+    font-weight: normal;
+    color: gray;
+  }
+
+  .pfptxtgrid1 {
+     display: grid;
+     grid-template-columns: 50px 1fr;
+     margin-top: 2px; 
+     margin-bottom: 10px;
+     align-items: center;
+  }
+
+  .pfptxtgrid2 {
+     display: grid;
+     grid-template-columns: 50px 1fr;
+     margin-top: 2px;
+     margin-bottom: 10px;
+     align-items: center; 
+  }
+
+  .pfptxtgrid3 {
+     display: grid;
+     grid-template-columns: 50px 1fr;
+     margin-top: 2px; 
+     margin-bottom:10px;
+     align-items: center;
+  }
+
+  .img1 {
+    width: 100%;
+  }
+
+  .img2 {
+    width: 100%;
+  }
+
+  .img3 {
+    width: 100%;
+  }
+
+  .img1sub {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+
+  .img2sub {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+
+  .img3sub {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+
+  .try-flex {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 40px;
+    background-color: rgb(107, 56, 107);
+    border-width: 1px;
+    border-style: solid;
+    border-color: gray;
+  }
+
+
+  .b1{
+    height: 20px;
+    background-color: rgb(107, 56, 107);
+    border-style: none;
+    color: white;
+  }
+
+  .search-input1 {
+    height: 20px;
+    border-radius: 18px;
+    border-color: rgb(107, 56, 107);
+    border-style: none;
+    flex-grow: 1;
+    max-width: 500px;
+    margin-left: 5px;
+    margin-right: 5px;
+  }
+
+  .b3 {
+    height: 30px;
+    background-color: rgb(107, 56, 107);
+    border-color: white;
+    border-width: 1px;
+  }
