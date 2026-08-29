@@ -14,7 +14,6 @@ body {
   transition: background-color 0.7s ease, color 0.7s ease;
 }
 
-/* Hide mobile hamburger on desktop */
 .mobile-nav-btn {
   display: none;
 }
@@ -277,7 +276,8 @@ body {
 .about-span,
 .reach-span,
 .why-me-span,
-.review-span {
+.review-span,
+.project-span {
   margin: 0;
   color: transparent;
   background: linear-gradient(90deg, #FF8C00 0%, #FFe33f 50%, #F22920 100%);
@@ -735,7 +735,6 @@ body {
   border-radius: 12px;
   padding: 10px 20px;
   box-sizing: border-box;
-  /* Subtle gradient — dark at top, slightly lighter at bottom */
   background: linear-gradient(
     145deg,
     rgba(255, 255, 255, 0.05) 0%,
@@ -743,7 +742,6 @@ body {
   );
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  /* Soft glow on the border */
   box-shadow:
             0 1px 0 rgba(255, 255, 255, 0.06) inset,
             0 10px 30px rgba(0, 0, 0, 0.4);
@@ -786,6 +784,93 @@ body {
   }
 }
 
+#project {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.project-card {
+  background-color: #0b0b0b;
+  border: 1px solid #1a1a1a;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  border-color: #333;
+  transform: translateY(-3px);
+}
+
+.project-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.project-details {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-tags {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #777;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.project-details h3 {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.project-details p {
+  color: #888;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+  flex-grow: 1;
+}
+
+.project-btn {
+  color: blue;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid blue;
+  width: fit-content;
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.project-btn:hover {
+  color: blue;
+  border-color: blue;
+}
+
 #review {
   max-width: 1100px;
   margin: 0 auto;
@@ -801,7 +886,6 @@ body {
   width: 100%;
 }
 
-/* Top row: 3 cards, each spanning 2 columns (2 + 2 + 2 = 6) */
 .review-box:nth-child(1) {
   grid-column: span 2;
 }
@@ -812,12 +896,11 @@ body {
   grid-column: span 2;
 }
 
-/* Bottom row: 2 cards, each spanning 2 columns, offset to center them */
 .review-box:nth-child(4) {
-  grid-column: 2 / span 2; /* Starts at grid line 2, spans columns 2 & 3 */
+  grid-column: 2 / span 2; 
 }
 .review-box:nth-child(5) {
-  grid-column: 4 / span 2; /* Starts at grid line 4, spans columns 4 & 5 */
+  grid-column: 4 / span 2; 
 }
 
 .review-box {
