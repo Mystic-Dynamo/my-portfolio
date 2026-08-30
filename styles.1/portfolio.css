@@ -956,6 +956,13 @@ body {
   font-size: 20px;
 }
 
+.reach-tool-boxes {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  white-space: nowrap;
+}
+
 /* ═══════════════════════════════════════════════
    MOBILE RESPONSIVE STYLES — Max Width: 768px
    Everything below only applies on small screens.
@@ -1236,15 +1243,8 @@ body {
   font-size: 16px;
 }
 
-  .tool-boxes-reach {
-  flex-direction: row;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.tool-boxes-reach .button-1,
-.tool-boxes-reach .button-2 {
+.reach-tool-boxes .button-1,
+.reach-tool-boxes .button-2 {
   margin-top: 0;
   width: auto;
 }
